@@ -2,3 +2,6 @@
 
 * [fw01](https://github.com/Local-Hosts-SYS265/SYS265_Final/wiki/fw01)
 * [dc01](https://github.com/Local-Hosts-SYS265/SYS265_Final/wiki/dc01)
+* [dc02](https://github.com/Local-Hosts-SYS265/SYS265_Final/wiki/dc02)
+* [w01](https://github.com/Local-Hosts-SYS265/SYS265_Final/wiki/w01)
+* [w02](https://github.com/Local-Hosts-SYS265/SYS265_Final/wiki/w02)
