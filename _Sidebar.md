@@ -8,3 +8,4 @@
 * [w01](https://github.com/Local-Hosts-SYS265/SYS265_Final/wiki/w01)
 * [w02](https://github.com/Local-Hosts-SYS265/SYS265_Final/wiki/w02)
 * [mgmt01](https://github.com/Local-Hosts-SYS265/SYS265_Final/wiki/mgmt01)
+* [mgmt02](https://github.com/Local-Hosts-SYS265/SYS265_Final/wiki/MGMT02)
