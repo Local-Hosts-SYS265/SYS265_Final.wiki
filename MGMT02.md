@@ -1,1 +1,2 @@
-Document for MGMT02
+## On MGMT02
+A new user called ansible01 has been created on the system, which will be used to run Ansible automation tasks. An SSH key was also generated for this user using ssh-keygen, which creates a pair of keys, a private key that stays on the machine and a public key that was uploaded to the team's GitHub repository. This allows Ansible to securely connect to and manage other servers without needing a password, using the SSH key as authentication instead.
