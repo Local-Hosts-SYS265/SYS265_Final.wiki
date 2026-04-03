@@ -10,3 +10,4 @@
 * [mgmt01](https://github.com/Local-Hosts-SYS265/SYS265_Final/wiki/mgmt01)
 * [mgmt02](https://github.com/Local-Hosts-SYS265/SYS265_Final/wiki/MGMT02)
 * [DHCP01](https://github.com/Local-Hosts-SYS265/SYS265_Final/wiki/DHCP01)
+* [DHCP02](https://github.com/Local-Hosts-SYS265/SYS265_Final/wiki/DHCP02)
