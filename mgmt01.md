@@ -1,1 +1,4 @@
-Build Documentation
+## MGMT01 has been joined to the hostmen.local 
+Domain and logged in with a domain account. The Remote Server Administration Tools are being installed on MGMT01, which allows it to remotely manage the domain controllers without needing a graphical interface on them. The specific tools being installed include AD DS and AD LDS Tools for managing Active Directory, DHCP Server Tools for managing IP address assignments, DNS Server Tools for managing domain name resolution, and File Services Tools for managing shared storage. These tools give MGMT01 a full graphical interface to manage all the core network services running on the Core servers, meaning the administrator can manage everything from one central management machine without ever needing to log directly into DC01 or DC02.
+
+<img width="567" height="524" alt="image" src="https://github.com/user-attachments/assets/2e25e02e-dd67-4f0f-b21e-2c15cd83c8dd" />
