@@ -2,12 +2,12 @@
 
 ## **Build Documentation**
 
-* [fw01](https://github.com/Local-Hosts-SYS265/SYS265_Final/wiki/fw01)
-* [dc01](https://github.com/Local-Hosts-SYS265/SYS265_Final/wiki/dc01 - Carter)
-* [dc02](https://github.com/Local-Hosts-SYS265/SYS265_Final/wiki/dc02)
-* [w01](https://github.com/Local-Hosts-SYS265/SYS265_Final/wiki/w01)
-* [w02](https://github.com/Local-Hosts-SYS265/SYS265_Final/wiki/w02)
-* [mgmt01](https://github.com/Local-Hosts-SYS265/SYS265_Final/wiki/mgmt01)
+* [fw01](https://github.com/Local-Hosts-SYS265/SYS265_Final/wiki/fw01-%E2%80%90-Carter)
+* [dc01](https://github.com/Local-Hosts-SYS265/SYS265_Final/wiki/dc01-%E2%80%90-Carter)
+* [dc02](https://github.com/Local-Hosts-SYS265/SYS265_Final/wiki/dc02-%E2%80%90-Carter)
+* [w01](https://github.com/Local-Hosts-SYS265/SYS265_Final/wiki/w01-%E2%80%90-Trevor)
+* [w02](https://github.com/Local-Hosts-SYS265/SYS265_Final/wiki/w02-%E2%80%90-Trevor)
+* [mgmt01](https://github.com/Local-Hosts-SYS265/SYS265_Final/wiki/mgmt01-%E2%80%90-Hamed-Trevor)
 * [mgmt02](https://github.com/Local-Hosts-SYS265/SYS265_Final/wiki/MGMT02)
-* [DHCP01](https://github.com/Local-Hosts-SYS265/SYS265_Final/wiki/DHCP01)
-* [DHCP02](https://github.com/Local-Hosts-SYS265/SYS265_Final/wiki/DHCP02)
+* [DHCP01](https://github.com/Local-Hosts-SYS265/SYS265_Final/wiki/DHCP01-%E2%80%90-Hamed)
+* [DHCP02](https://github.com/Local-Hosts-SYS265/SYS265_Final/wiki/DHCP02-%E2%80%90-Hamed)
