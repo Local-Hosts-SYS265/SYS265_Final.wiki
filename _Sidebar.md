@@ -8,6 +8,6 @@
 * [w01](https://github.com/Local-Hosts-SYS265/SYS265_Final/wiki/w01-%E2%80%90-Trevor)
 * [w02](https://github.com/Local-Hosts-SYS265/SYS265_Final/wiki/w02-%E2%80%90-Trevor)
 * [mgmt01](https://github.com/Local-Hosts-SYS265/SYS265_Final/wiki/mgmt01-%E2%80%90-Hamed-Trevor)
-* [mgmt02](https://github.com/Local-Hosts-SYS265/SYS265_Final/wiki/MGMT02)
+* [mgmt02](https://github.com/Local-Hosts-SYS265/SYS265_Final/wiki/MGMT02-%E2%80%90-Carter)
 * [DHCP01](https://github.com/Local-Hosts-SYS265/SYS265_Final/wiki/DHCP01-%E2%80%90-Hamed)
 * [DHCP02](https://github.com/Local-Hosts-SYS265/SYS265_Final/wiki/DHCP02-%E2%80%90-Hamed)
