@@ -7,4 +7,7 @@ This server acts as the primary DHCP server, responsible for leasing IP addresse
 
 
 
-## DHCP 2
+# DHCP 2
+
+### DHCP Server 2 — 172.16.1.11
+This server acts as the secondary (failover) DHCP server, configured as a partner to Server 1. It shares the same scope configuration and is kept in sync with the primary server. If Server 1 goes offline, this server seamlessly continues leasing IP addresses to clients, ensuring there is no disruption to network connectivity.
