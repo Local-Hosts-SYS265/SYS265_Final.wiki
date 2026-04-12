@@ -11,3 +11,8 @@
 * [mgmt02](https://github.com/Local-Hosts-SYS265/SYS265_Final/wiki/MGMT02-%E2%80%90-Carter)
 * [DHCP01](https://github.com/Local-Hosts-SYS265/SYS265_Final/wiki/DHCP01-%E2%80%90-Hamed)
 * [DHCP02](https://github.com/Local-Hosts-SYS265/SYS265_Final/wiki/DHCP02-%E2%80%90-Hamed)
+
+## **Milestones**
+
+* [Milestone 1](https://github.com/Local-Hosts-SYS265/SYS265_Final/milestone/1)
+* [Milestone 2](https://github.com/Local-Hosts-SYS265/SYS265_Final/milestone/2)
