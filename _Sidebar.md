@@ -27,4 +27,4 @@
 
 ## **Boards**
 
-[265 Final](https://github.com/orgs/Local-Hosts-SYS265/projects/1)
+* [265 Final](https://github.com/orgs/Local-Hosts-SYS265/projects/1)
