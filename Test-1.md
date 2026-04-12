@@ -27,3 +27,16 @@ To verify redundancy, DHCP Server 2 (172.16.1.11) will be powered off. An ipconf
 
 ### DHCP Server 2 — 172.16.1.11 Offers 172.16.1.151 to 172.16.1.200
 This server acts as the secondary (failover) DHCP server, configured as a partner to Server 1. It shares the same scope configuration and is kept in sync with the primary server. If Server 1 goes offline, this server seamlessly continues leasing IP addresses to clients, ensuring there is no disruption to network connectivity.
+
+### DHCP 1 off
+<img width="304" height="375" alt="image" src="https://github.com/user-attachments/assets/2af7e369-ff9d-4167-b830-7434e214f5f4" />
+
+### Previous Config
+
+<img width="679" height="489" alt="image" src="https://github.com/user-attachments/assets/918c5487-4185-482e-850e-c9fd11bd0390" />
+
+### DHCP release and renew
+<img width="434" height="231" alt="image" src="https://github.com/user-attachments/assets/f86fa2b7-e0fd-4498-bf15-366a80a89dee" />
+
+### New Config
+<img width="703" height="486" alt="image" src="https://github.com/user-attachments/assets/0f55a923-8799-4cf6-aca2-6bc48a5adb6e" />
