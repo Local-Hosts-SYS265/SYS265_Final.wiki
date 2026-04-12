@@ -9,6 +9,13 @@ This server acts as the primary DHCP server, responsible for leasing IP addresse
 
 To verify redundancy, DHCP Server 2 (172.16.1.11) will be powered off. An ipconfig /release followed by an ipconfig /renew will then be run on a client machine to confirm that Server 1 successfully handles the DHCP request and assigns a valid IP address lease on its own.
 
+<img width="312" height="378" alt="image" src="https://github.com/user-attachments/assets/9bbce100-08c6-4144-8a6e-664937acec2c" />
+
+### Previous DHCP Config
+<img width="682" height="465" alt="image" src="https://github.com/user-attachments/assets/93258be8-ec6e-4d37-838a-c0bbd9aa19e9" />
+
+## DHCP release and renew
+<img width="434" height="231" alt="image" src="https://github.com/user-attachments/assets/f86fa2b7-e0fd-4498-bf15-366a80a89dee" />
 
 
 
