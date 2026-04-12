@@ -16,3 +16,9 @@
 
 * [Milestone 1](https://github.com/Local-Hosts-SYS265/SYS265_Final/milestone/1)
 * [Milestone 2](https://github.com/Local-Hosts-SYS265/SYS265_Final/milestone/2)
+
+## Tests
+
+* [Test 1]
+* [Test 2]
+* [Test 3]
