@@ -2,8 +2,13 @@
 Redundant DHCP
 To ensure DHCP remains available even if one server fails, two DHCP servers have been configured in a failover setup.
 
-#### DHCP Server 1 — 172.16.1.10
+### DHCP Server 1 — 172.16.1.10
 This server acts as the primary DHCP server, responsible for leasing IP addresses to clients on the network. It has been configured with the full DHCP scope, including the IP address pool, subnet mask, default gateway, and DNS server settings. In the event that this server becomes unavailable, Server 2 will automatically take over to ensure uninterrupted IP address assignment.
+
+# Testing DHCP 1 or redundancy 
+
+To verify redundancy, DHCP Server 2 (172.16.1.11) will be powered off. An ipconfig /release followed by an ipconfig /renew will then be run on a client machine to confirm that Server 1 successfully handles the DHCP request and assigns a valid IP address lease on its own.
+
 
 
 
