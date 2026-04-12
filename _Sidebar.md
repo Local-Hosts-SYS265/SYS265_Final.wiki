@@ -14,7 +14,8 @@
 
 ## **Milestones**
 
-* [Milestone 1](https://github.com/Local-Hosts-SYS265/SYS265_Final/milestone/1) [Video](https://drive.google.com/file/d/165FocMb8NrNfUm1x_ZweYP442T5O_AhE/view?usp=sharing)
+* [Milestone 1](https://github.com/Local-Hosts-SYS265/SYS265_Final/milestone/1) 
+> [Video](https://drive.google.com/file/d/165FocMb8NrNfUm1x_ZweYP442T5O_AhE/view?usp=sharing)
 * [Milestone 2](https://github.com/Local-Hosts-SYS265/SYS265_Final/milestone/2)
 
 ## Tests
