@@ -17,6 +17,9 @@ To verify redundancy, DHCP Server 2 (172.16.1.11) will be powered off. An ipconf
 ## DHCP release and renew
 <img width="434" height="231" alt="image" src="https://github.com/user-attachments/assets/f86fa2b7-e0fd-4498-bf15-366a80a89dee" />
 
+### New Config
+
+<img width="679" height="489" alt="image" src="https://github.com/user-attachments/assets/918c5487-4185-482e-850e-c9fd11bd0390" />
 
 
 # DHCP 2
