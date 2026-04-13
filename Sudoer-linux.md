@@ -3,7 +3,7 @@
 ## Created a directory
 In the suodoer folder and added domain-admins
 
-# % This is a group, not a user
+#### % This is a group, not a user
 
 <img width="1253" height="116" alt="image" src="https://github.com/user-attachments/assets/86836f40-d198-437f-a2ac-eeb57abbe831" />
 
