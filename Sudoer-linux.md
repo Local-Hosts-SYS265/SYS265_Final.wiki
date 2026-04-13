@@ -1,5 +1,9 @@
 <img width="507" height="94" alt="image" src="https://github.com/user-attachments/assets/cd80584a-8216-440b-831e-180af7bab0ec" />
 
+## created a directory
+In the suodoer folder and added domain-admins
+
+<img width="1253" height="116" alt="image" src="https://github.com/user-attachments/assets/86836f40-d198-437f-a2ac-eeb57abbe831" />
 
 
-<img width="710" height="458" alt="image" src="https://github.com/user-attachments/assets/b0e6a88b-5707-4121-bd0f-4ad45141d6b6" />
+<img width="451" height="101" alt="image" src="https://github.com/user-attachments/assets/8bc639ec-f653-42c8-bb04-85e1b7811a06" />
