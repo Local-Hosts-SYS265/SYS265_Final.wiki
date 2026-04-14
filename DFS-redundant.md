@@ -46,8 +46,10 @@
 **Evidence:**
 - Test file created on workstation showed **brown/yellow sync overlay icon**
 - Confirms file is being tracked for sync to `\\hostmen.local\Profiles`
+<img width="895" height="515" alt="image" src="https://github.com/user-attachments/assets/69d47513-1247-4924-b349-3f00973165a3" />
 
 ✅ **PASS** - Profile syncing to DFS share confirmed
+<img width="868" height="491" alt="image" src="https://github.com/user-attachments/assets/ad55bcdd-3498-41d0-8df9-0b0ef9d6d3a3" />
 
 ---
 
