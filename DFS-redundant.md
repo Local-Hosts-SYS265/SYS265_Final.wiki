@@ -20,6 +20,7 @@
 - hamed-adm.HOSTMEN
 - hamed-adm.V6
 - hamed-guest.V6
+<img width="867" height="515" alt="image" src="https://github.com/user-attachments/assets/3ff0cf25-bf95-48fa-9cce-5fd0837111e9" />
 
 ✅ **PASS** - DFS replication working between DFS01 and DFS02
 
