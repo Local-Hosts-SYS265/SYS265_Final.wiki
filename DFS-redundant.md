@@ -1,46 +1,77 @@
-# Task 10 - DFS Roaming Profile & Folder Redirection Testing
-**Date:** April 14, 2026  
-**Domain:** hostmen.local  
-**Tested by:** Hamed
+✅ **PASS** - Redirect_Wks GPO successfully applying to workstation
 
 ---
 
-## Environment Setup
+## Test 2 - DFS Replication Verification
 
-| Component | Details |
-|---|---|
-| Domain | hostmen.local |
-| DFS Namespace | \\hostmen.local\Profiles |
-| DFS Server 1 | \\DFS01-LOCAL.hostmen.local\DFS\Profiles |
-| DFS Server 2 | \\DFS02-LOCAL.hostmen.local\DFS\Profiles |
-| Local Path | C:\Shares\DFS\Profiles |
-| GPO Name | Redirect_Wks |
-| GPO Linked To | hostmen.local (domain level) |
-| Security Filtering | WKS_Group (WKS01-LOCAL, WKS02-LOCAL) |
+**Checked both DFS servers for profile folders:**
 
----
+| Server | Path | Status |
+|---|---|---|
+| DFS01 | \\DFS01-LOCAL.hostmen.local\DFS\Profiles | ✅ Contains user folders |
+| DFS02 | \\DFS02-LOCAL.hostmen.local\DFS\Profiles | ✅ Contains replicated folders |
 
-## GPO Configuration
+**Profile folders found on both servers:**
+- Administrator.HOSTMEN
+- Administrator.V6
+- Carter-Guest.HOSTMEN
+- Carter-Guest.V6
+- hamed.V6
+- hamed-adm.HOSTMEN
+- hamed-adm.V6
+- hamed-guest.V6
 
-### Roaming Profile Path
-- **Setting:** Set roaming profile path for all users logging onto this computer
-- **State:** Enabled
-- **Path:** `\\hostmen.local\Profiles\%username%`
-
-### Home Folder
-- **Setting:** Set user home folder
-- **State:** Enabled
-- **Location:** On the network
-- **Path:** `\\hostmen.local\Profiles\`
-- **Drive Letter:** Z:
+✅ **PASS** - DFS replication working between DFS01 and DFS02
 
 ---
 
-## Test 1 - GPO Application Verification
+## Test 3 - DFS Failover Test (Both Servers Offline)
 
-**Command run:**
-```powershell
-gpresult /r /scope user
-```
+**Steps taken:**
+1. Shut down both DFS01 and DFS02
+2. Attempted user logon on workstation
 
 **Result:**
+- Users were able to logon successfully with **no errors**
+- Windows fell back to **locally cached profile**
+- This is expected behavior per Microsoft documentation
+
+✅ **PASS** - Cached profile loaded correctly when DFS unavailable
+
+---
+
+## Test 4 - Profile Sync Verification
+
+**Evidence:**
+- Test file created on workstation showed **brown/yellow sync overlay icon**
+- Confirms file is being tracked for sync to `\\hostmen.local\Profiles`
+
+✅ **PASS** - Profile syncing to DFS share confirmed
+
+---
+
+## DFS Replication Group
+
+| Setting | Details |
+|---|---|
+| Replication Group | Profile-RG |
+| Replicated Folder | Profiles |
+| DFS01 Local Path | C:\Shares\DFS\Profiles |
+| DFS02 Local Path | C:\Shares\DFS\Profiles |
+| Staging Quota | 4.00 GB each |
+| Status | Enabled on both members |
+
+---
+
+## Summary
+
+| Test | Result |
+|---|---|
+| GPO applying to WKS01/WKS02 | ✅ PASS |
+| Roaming profile path configured | ✅ PASS |
+| Home folder mapped to Z: | ✅ PASS |
+| DFS replication between servers | ✅ PASS |
+| Failover when DFS offline | ✅ PASS (cached profile) |
+| Profile sync icon confirmed | ✅ PASS |
+
+**Task 10 - COMPLETE** ✅
