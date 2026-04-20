@@ -81,7 +81,7 @@ Use Ansible to install an apt package on all applicable Linux hosts.
 ```
 
 ## Playbook Contents
-```
+```yaml
 - name: Install apt package
   hosts: linux
   become: yes
