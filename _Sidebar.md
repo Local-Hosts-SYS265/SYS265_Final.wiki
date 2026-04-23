@@ -24,6 +24,13 @@
 * [Test 1](https://github.com/Local-Hosts-SYS265/SYS265_Final/wiki/Test-1)
 * [Test 2](https://github.com/Local-Hosts-SYS265/SYS265_Final/wiki/Test-2)
 * [Test 3](https://github.com/Local-Hosts-SYS265/SYS265_Final/wiki/Test-3)
+* [Test 4](https://github.com/Local-Hosts-SYS265/SYS265_Final/wiki/Sudoer-linux)
+* [Test 5]()
+* [Test 6]()
+* [Test 7]()
+* [Test 8](https://github.com/Local-Hosts-SYS265/SYS265_Final/wiki/Test-8)
+* [Test 9](https://github.com/Local-Hosts-SYS265/SYS265_Final/wiki/Test-9)
+* [Test 10](https://github.com/Local-Hosts-SYS265/SYS265_Final/wiki/Test-10)
 
 ## **Boards**
 
