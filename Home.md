@@ -14,7 +14,7 @@
 | Group Sudo | Create an AD security group called linux-admins with root access | [4](https://github.com/Local-Hosts-SYS265/SYS265_Final/wiki/Sudoer-linux)
 | Docker Wiki | Install docker and a wiki/application of your choice on docker | [5](https://github.com/Local-Hosts-SYS265/SYS265_Final/wiki/Docker-%E2%80%90-Trevor)
 | GPO Wallpaper | Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1 | [6]
-| Profiles and Shares on DFS | Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share. | [7]
+| Profiles and Shares on DFS | Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share. | [7](https://github.com/Local-Hosts-SYS265/SYS265_Final/wiki/DFS-Redundant)
 | Apt | Use Ansible to install an apt-package. | [8](https://github.com/Local-Hosts-SYS265/SYS265_Final/wiki/Test-8)
 | Linux Local | Use Ansible to add a new Linux local user can be an SSH user or one with a password. | [9](https://github.com/Local-Hosts-SYS265/SYS265_Final/wiki/Test-9)
 | Domain User | Use Ansible to add a new Windows domain user. | [10](https://github.com/Local-Hosts-SYS265/SYS265_Final/wiki/Test-10)
