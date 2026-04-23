@@ -108,7 +108,7 @@ Use Ansible to install an apt package on all applicable Linux hosts.
 ```
 ## Run Command
 ```bash
-ansible-playbook /etc/ansible/playbooks/apt_package.yaml --ask-pass
+ansible-playbook /etc/ansible/playbooks/apt_package.yaml
 ```
 # Task 12 use yum... 
 
@@ -153,7 +153,7 @@ Use Ansible to add a new Linux local user with a password.
 
 ## Run Command
 ```bash
-ansible-playbook /etc/ansible/playbooks/linux_localuser.yaml --ask-pass --ask-become-pass
+ansible-playbook /etc/ansible/playbooks/linux_localuser.yaml
 ```
 
 ## Notes
