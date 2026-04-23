@@ -1,3 +1,9 @@
+# How to Install docker
+
+Follow steps 1-3 of this page https://docs.docker.com/engine/install/ubuntu/
+
+
+
 # Vaultwarden Docker Setup
 
 ## Step 1 — Create project directory
